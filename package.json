@@ -10,11 +10,11 @@
     "@mui/icons-material": "^5.2.5",
     "@mui/material": "^5.2.5",
     "@vertexvis/api-client-node": "^0.45.1",
-    "@vertexvis/viewer-react": "^0.22.0",
-    "next": "^12.3.5",
+    "@vertexvis/viewer-react": "^0.24.5",
+    "next": "^14.2.35",
     "papaparse": "^5.7",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "react-dropzone": "^11.4",
     "react-hotkeys-hook": "^3.4"
   },
@@ -33,7 +33,7 @@
     "prettier": "^2.5",
     "raw-loader": "^4.0",
     "tslib": "^2.9",
-    "typescript": "^4"
+    "typescript": "5.9.3"
   },
   "scripts": {
     "build": "next build",
