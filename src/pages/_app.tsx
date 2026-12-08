@@ -1,5 +1,3 @@
-import "@vertexvis/viewer/dist/viewer/viewer.css";
-
 import createCache from "@emotion/cache";
 import { CacheProvider } from "@emotion/react";
 import CssBaseline from "@mui/material/CssBaseline";
