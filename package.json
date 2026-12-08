@@ -33,7 +33,7 @@
     "prettier": "^2.5",
     "raw-loader": "^4.0",
     "tslib": "^2.9",
-    "typescript": "^4"
+    "typescript": "^7"
   },
   "scripts": {
     "build": "next build",
